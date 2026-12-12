@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.clarityone/clarityone-publishing",
+  "title": "ClarityOne Publishing",
+  "description": "Primary-source scriptures, nondual classics, Free Books, and store links from ClarityOne.",
+  "websiteUrl": "https://www.clarityone.org",
+  "version": "1.0.2",
+  "repository": {
+    "url": "https://github.com/benhassine-clarityone/clarityone-mcp-server",
+    "source": "github",
+    "id": "1493743935"
+  },
+  "icons": [
+    {
+      "src": "https://www.clarityone.org/apple-touch-icon-180x180.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.clarityone.org/mcp"
+    }
+  ]
+}
