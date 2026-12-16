@@ -1,6 +1,7 @@
 # ClarityOne Publishing MCP Server
 
 [![mcptry](https://mcptry.com/badge/org.clarityone/clarityone-publishing)](https://mcptry.com/servers/org.clarityone/clarityone-publishing)
+[![M8ven Score](https://m8ven.ai/badge/mcp/benhassine-clarityone-clarityone-mcp-server-dc7yke?v=da499b4864921b4c6dc858066880ad94)](https://m8ven.ai/mcp/benhassine-clarityone-clarityone-mcp-server-dc7yke?s=readme)
 
 Remote Model Context Protocol (MCP) server for **[ClarityOne Publishing](https://www.clarityone.org)**, providing read-only access to illustrated primary-source scripture translations, nondual classics, Free Books, original-script passages, and direct bookstore links.
 
